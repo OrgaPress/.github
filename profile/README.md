@@ -16,5 +16,5 @@ ORGA Press는 여러 매거진을 만들고 발행하는 곳입니다.
 
 | | 매거진 | Instagram |
 |---|---|---|
-| 🟨 | **TRACE** · 사건의 전말 | [@tracemag.kr](https://www.instagram.com/tracemag.kr/) |
-| 🟥 | **TOX** · 해외 마케팅·브랜드 트렌드 | [@tox.mag](https://www.instagram.com/tox.mag/) |
+| <img src="assets/trace-avatar.png" width="32" alt="TRACE"> | **TRACE** · 사건의 전말 | [@tracemag.kr](https://www.instagram.com/tracemag.kr/) |
+| <img src="assets/tox-avatar.png" width="32" alt="TOX"> | **TOX** · 해외 마케팅·브랜드 트렌드 | [@tox.mag](https://www.instagram.com/tox.mag/) |
